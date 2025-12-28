@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <h3>Yannie's Portfolio</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#awards">Awards</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle dark/light mode">☀️</button>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="container">
+            <div class="home-inner">
+                <div class="home-text">
+                    <h1>Turning Code and Cables into Creativity</h1>
+                    <h2 class="home-sub">IT STUDENT • Ms. Yannie</h2>
+                    <p class="home-small">The goal is progress, not perfection. Perfection is a ceiling, but progress is a ladder that never ends.</p>
+                    <div class="home-cta">
+                        <a class="btn primary" href="#projects">View Projects</a>
+                        <a class="btn ghost" href="#contact">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="home-photo-container">
+                    <div class="photo-card">
+                        <img class="main-photo" src="Photo/portfolio.jpeg" alt="portrait">
+                        <img class="accent-photo" src="Photo/portfolio2.jpg" alt="accent">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="content">
+                <div>
+                    <h2>About Me</h2>
+                    <p> I am now a second-year BSIT student. I was an ABM student during senior high school, and I once dreamed of becoming a flight attendant, living a full-glam life, always looking neat and pretty, and learning different languages from other countries. However, the universe had other plans, which is why I am here now, learning computer languages.</p>
+                    <p>At first, I was very frustrated because I never imagined myself in this path. I was even more surprised that I was given the chance to continue, even though this course often feels overwhelming for me. My progress may be slow, but one thing about me is that I never quit what I start. I still hope that someday, I will have the chance to pursue what I truly want.</p>
+                    <p>I have a strong passion for technology, especially in creating websites and working with network cables. I enjoy designing user-friendly web interfaces while also exploring the technical side of networking and connectivity. Combining creativity with hands-on skills allows me to learn and grow in both web development and hardware setups.</p>
+                </div>
+                <div class="about-images">
+                    <img src="Photo/about.jpg" alt="about">
+                    <img src="Photo/P1.jpg" alt="P1">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>C language</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Tools</h3>
+                    <ul>
+                        <li>VSCode</li>
+                        <li>Docker</li>
+                        <li>Linux</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Communication</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Areas</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Networking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <img src="Photo/system.png" alt="system">
+                    <h3>LOST AND FOUND ITEM RECORDING SYSTEM</h3>
+                    <p>Lost and Found System records and tracks lost items to help return them to their rightful owners quickly and securely.</p>
+                    <p><strong>Role:</strong> Project manager. <strong>Tools:</strong> Python 3, Tkinter + ttkbootstrap, SQLite, OpenCV & pyzbar, Pillow, ReportLab & CSV.</p>
+                </div>
+                <div class="project">
+                    <img src="Photo/N8N.jpg" alt="N8N">
+                    <h3>N8N Google Sheet Operation</h3>
+                    <p>A Google Sheet integrated with n8n automates data handling by connecting spreadsheets to workflows, allowing automatic updates, processing, and notifications without manual work.</p>
+                    <p><strong>Role:</strong> Workflow Developer. <strong>Tools:</strong> Google Sheets, n8n, Google API, Web Browser.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards">
+        <div class="container">
+            <h2>Awards & Certifications</h2>
+            <ul>
+                <li><img src="Photo/2025.jpg" alt="2025"> Best Speaker of the Contemporary Arts Debate (2025)</li>
+                <li><img src="Photo/2024.jpg" alt="2024"> Finished senior high school as an honor student. (2024)</li>
+                <li><img src="Photo/2022.jpg" alt="2022"> Finished high school as an honor student. (2022)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <p>Email: @mahalkogmail.com</p>
+            <div class="social-links">
+                <a href="https://github.com/yourusername">GitHub</a>
+                <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+                <a href="https://facebook.com/yourpage">Facebook</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
